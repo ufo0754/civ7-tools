@@ -40,6 +40,26 @@ export default function PatchNotesDlcPage() {
           </ul>
         </section>
       </div>
+      <section className="rounded-2xl border p-5 space-y-2 text-xs leading-relaxed" style={{ backgroundColor: "var(--ap-surface)", borderColor: "var(--ap-border)", color: "var(--ap-muted)" }}>
+        <h2 className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>Official Release Sources</h2>
+        <ul className="list-disc space-y-1.5 pl-5">
+          <li>
+            <a className="underline underline-offset-2" style={{ color: "var(--ap-text)" }} href="https://store.steampowered.com/news/app/1295660/view/762960796751757718" target="_blank" rel="noopener noreferrer">
+              This Month in Civ: December Update and News Recap (Dec 18, 2026)
+            </a>
+          </li>
+          <li>
+            <a className="underline underline-offset-2" style={{ color: "var(--ap-text)" }} href="https://store.steampowered.com/news/app/1295660/view/672886805331184405" target="_blank" rel="noopener noreferrer">
+              This Month in Civ: November Update and News Recap (Nov 30, 2026)
+            </a>
+          </li>
+          <li>
+            <a className="underline underline-offset-2" style={{ color: "var(--ap-text)" }} href="https://store.steampowered.com/news/app/1295660" target="_blank" rel="noopener noreferrer">
+              Official Civilization VII Steam News Hub
+            </a>
+          </li>
+        </ul>
+      </section>
       <GuideFaq items={FAQS} />
     </div>
   );
