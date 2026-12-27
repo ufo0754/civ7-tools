@@ -17,6 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/crises-independent-powers`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/patch-notes-dlc`, lastModified: "2026-12-27", changeFrequency: "weekly", priority: 0.95 },
     { url: `${base}/commanders-treasure-fleets`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/wonders-ui-mods`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/culture-artifacts-espionage`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/pc-crash-fixes`, lastModified: "2026-12-25", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/about`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.4 },
     { url: `${base}/privacy`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.3 },

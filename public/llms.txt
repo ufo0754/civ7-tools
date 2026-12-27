@@ -17,4 +17,6 @@ Steam App ID: 1295660
 - /crises-independent-powers : End-of-Age Crises, Legacy Cards, Independent Powers & Unique Quarters guide
 - /patch-notes-dlc : Update 1.5.1 (Nov 2026), 1.5.0 TSL Earth & Hall of History DLC summary
 - /commanders-treasure-fleets : Top Army/Fleet Commander promotions & Distant Lands Treasure Fleet guide
+- /wonders-ui-mods : Antiquity Wonders tier list & 5 essential Steam Workshop UI mods
+- /culture-artifacts-espionage : Modern Age Culture Victory (15 Artifacts, World's Fair), Espionage & Sanctions guide
 - /pc-crash-fixes : DX12/Vulkan crash and mod compatibility troubleshooting

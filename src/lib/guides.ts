@@ -85,4 +85,16 @@ export const guides = {
       "Prioritize Initiative for Army Commanders and Weather Gage for Fleet Commanders. In Exploration, settle coastal Distant Lands near treasure resources with a Fishing Quay to spawn Treasure Fleets.",
     sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
   },
+  "/wonders-ui-mods": {
+    label: "Wonders & UI Mods",
+    answer:
+      "Gate of All Nations anchors Antiquity S-Tier Wonders alongside Colossus, Nalanda, and Pyramid of the Sun. On PC, Workshop UI mods like Detailed Map Tacks and Mav's UI Overhaul close key planning gaps.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/culture-artifacts-espionage": {
+    label: "Culture Victory & Sanctions",
+    answer:
+      "Win Culture in the Modern Age by displaying 15 Artifacts via Explorers (Natural History + Hegemony) and completing the World's Fair, while deploying Influence-powered Sanctions to slow rival leaders.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
 } as const;

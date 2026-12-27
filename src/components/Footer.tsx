@@ -18,6 +18,8 @@ export function Footer() {
             <Link href="/crises-independent-powers" className="hover:underline">Crises</Link>
             <Link href="/patch-notes-dlc" className="hover:underline">Patch 1.5.1</Link>
             <Link href="/commanders-treasure-fleets" className="hover:underline">Commanders</Link>
+            <Link href="/wonders-ui-mods" className="hover:underline">Wonders &amp; Mods</Link>
+            <Link href="/culture-artifacts-espionage" className="hover:underline">Culture &amp; Spies</Link>
             <Link href="/pc-crash-fixes" className="hover:underline">Crash Fix</Link>
             <Link href="/about" className="hover:underline">About</Link>
             <Link href="/privacy" className="hover:underline">Privacy</Link>
