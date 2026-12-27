@@ -12,4 +12,5 @@ Steam App ID: 1295660
 - /age-transitions : What resets and what persists across Age transitions
 - /victory-conditions : Science, Culture, Economic, and Military victory tracks
 - /towns-vs-cities : Town specialization and settlement cap strategy
+- /mementos-factory-resources : Mementos switching, Factory Resource stacking & 7 Town Specializations chart
 - /pc-crash-fixes : DX12/Vulkan crash and mod compatibility troubleshooting

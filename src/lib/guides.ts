@@ -55,4 +55,10 @@ export const guides = {
       "When experiencing crashes in Civilization VII, verify game files, toggle between DirectX 12 and Vulkan, disable conflicting UI mods after patches, and update GPU drivers.",
     sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
   },
+  "/mementos-factory-resources": {
+    label: "Mementos & Factory Resources",
+    answer:
+      "Swap Mementos between Ages when selecting your next civ, stack multiple copies of the same Factory Resource inside one city to compound bonuses, and specialize outer settlements as Farming/Fishing, Hub, or Resort Towns.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
 } as const;
