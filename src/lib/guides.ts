@@ -73,4 +73,16 @@ export const guides = {
       "Survive end-of-Age Invasion, Plague, and Loyalty Crises to unlock next-Age Legacy Cards, integrate valuable Suzerain Independent Powers before Age resets, and complete Unique Quarters next to your Palace.",
     sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
   },
+  "/patch-notes-dlc": {
+    label: "Patch Notes (1.5.1) & DLC",
+    answer:
+      "Update 1.5.1 (Nov 2026) removed Great People from City Production queues, added Liberation Diplomacy, Map Search, Unit List, and smoothed Specialist costs to 2/3/4. Update 1.5.0 added TSL Earth and the Hall of History DLC.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/commanders-treasure-fleets": {
+    label: "Commanders & Treasure Fleets",
+    answer:
+      "Prioritize Initiative for Army Commanders and Weather Gage for Fleet Commanders. In Exploration, settle coastal Distant Lands near treasure resources with a Fishing Quay to spawn Treasure Fleets.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
 } as const;

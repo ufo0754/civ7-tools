@@ -15,4 +15,6 @@ Steam App ID: 1295660
 - /mementos-factory-resources : Mementos switching, Factory Resource stacking & 7 Town Specializations chart
 - /settlement-limit-happiness : Interactive War Support & Settlement Limit risk calculator
 - /crises-independent-powers : End-of-Age Crises, Legacy Cards, Independent Powers & Unique Quarters guide
+- /patch-notes-dlc : Update 1.5.1 (Nov 2026), 1.5.0 TSL Earth & Hall of History DLC summary
+- /commanders-treasure-fleets : Top Army/Fleet Commander promotions & Distant Lands Treasure Fleet guide
 - /pc-crash-fixes : DX12/Vulkan crash and mod compatibility troubleshooting
