@@ -14,7 +14,7 @@ export function WarSupportCalcClient() {
   const [enemyPushes, setEnemyPushes] = useState(0);
 
   const calc = useMemo(() => {
-    const warSupport = (surpriseWar ? -3 : 0) + (gateWonder ? 2 : 0) + myInfluencePushes - enemyPushes;
+    const warSupport = (surpriseWar ? -3 : 0) + (gateWonder ? 1 : 0) + myInfluencePushes - enemyPushes;
     const riskLevel = overCap >= 3 || warSupport <= -3 ? "High" : overCap >= 1 || warSupport < 0 ? "Moderate" : "Safe";
     return { warSupport, riskLevel };
   }, [overCap, surpriseWar, gateWonder, myInfluencePushes, enemyPushes]);
@@ -42,7 +42,7 @@ export function WarSupportCalcClient() {
           </label>
           <label className="flex items-center gap-2">
             <input data-track="civ_gate" type="checkbox" checked={gateWonder} onChange={(e) => setGateWonder(e.target.checked)} className="h-4 w-4 accent-amber-500" />
-            <span>Gate of All Nations (+2)</span>
+            <span>Gate of All Nations (+1)</span>
           </label>
         </div>
       </div>
