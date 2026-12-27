@@ -61,4 +61,16 @@ export const guides = {
       "Swap Mementos between Ages when selecting your next civ, stack multiple copies of the same Factory Resource inside one city to compound bonuses, and specialize outer settlements as Farming/Fishing, Hub, or Resort Towns.",
     sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
   },
+  "/settlement-limit-happiness": {
+    label: "Settlement Limit & War Support",
+    answer:
+      "Going over the Settlement Limit lowers local Happiness and triggers yield debuffs below zero. Avoid Surprise Wars (-3 War Support) and spend Influence during conflicts to swing War Support in your favor.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/crises-independent-powers": {
+    label: "Crises & Independent Powers",
+    answer:
+      "Survive end-of-Age Invasion, Plague, and Loyalty Crises to unlock next-Age Legacy Cards, integrate valuable Suzerain Independent Powers before Age resets, and complete Unique Quarters next to your Palace.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
 } as const;

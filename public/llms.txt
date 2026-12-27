@@ -13,4 +13,6 @@ Steam App ID: 1295660
 - /victory-conditions : Science, Culture, Economic, and Military victory tracks
 - /towns-vs-cities : Town specialization and settlement cap strategy
 - /mementos-factory-resources : Mementos switching, Factory Resource stacking & 7 Town Specializations chart
+- /settlement-limit-happiness : Interactive War Support & Settlement Limit risk calculator
+- /crises-independent-powers : End-of-Age Crises, Legacy Cards, Independent Powers & Unique Quarters guide
 - /pc-crash-fixes : DX12/Vulkan crash and mod compatibility troubleshooting

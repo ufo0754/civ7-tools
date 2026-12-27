@@ -14,6 +14,8 @@ export function Footer() {
             <Link href="/victory-conditions" className="hover:underline">Victory</Link>
             <Link href="/towns-vs-cities" className="hover:underline">Towns &amp; Cities</Link>
             <Link href="/mementos-factory-resources" className="hover:underline">Mementos</Link>
+            <Link href="/settlement-limit-happiness" className="hover:underline">War Support</Link>
+            <Link href="/crises-independent-powers" className="hover:underline">Crises</Link>
             <Link href="/pc-crash-fixes" className="hover:underline">Crash Fix</Link>
             <Link href="/about" className="hover:underline">About</Link>
             <Link href="/privacy" className="hover:underline">Privacy</Link>
