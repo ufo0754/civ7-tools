@@ -26,13 +26,13 @@ export function AdjacencyCalcClient() {
         <label className="space-y-1 text-xs font-medium" style={{ color: "var(--ap-muted)" }}>
           <span>Building Type</span>
           <select data-track="adj_type" value={bType} onChange={(e) => { setBType(e.target.value as typeof bType); trackGoal("adjacency_calculated"); }} className="h-10 w-full rounded-lg border px-2 text-sm" style={{ backgroundColor: "var(--ap-recessed)", borderColor: "var(--ap-border)", color: "var(--ap-text)" }}>
-            <option value="sci_prod">Science / Production (Resources)</option>
-            <option value="food_gold">Food / Gold (Coast &amp; Rivers)</option>
-            <option value="cult_hap">Culture / Happiness (Mountains)</option>
+            <option value="sci_prod">Science / Production</option>
+            <option value="food_gold">Food / Gold</option>
+            <option value="cult_hap">Culture / Happiness</option>
           </select>
         </label>
         <label className="space-y-1 text-xs font-medium" style={{ color: "var(--ap-muted)" }}>
-          <span>Matching Adjacent Tiles</span>
+          <span>Adjacent {bType === "sci_prod" ? "Resources" : bType === "food_gold" ? "Coast & Rivers" : "Mountains"}</span>
           <input data-track="adj_primary" type="number" min={0} max={6} value={primaryTiles} onChange={(e) => setPrimaryTiles(Math.max(0, Math.min(6, Number(e.target.value))))} className="h-10 w-full rounded-lg border px-2.5 text-sm font-mono" style={{ backgroundColor: "var(--ap-recessed)", borderColor: "var(--ap-border)", color: "var(--ap-text)" }} />
         </label>
         <label className="space-y-1 text-xs font-medium" style={{ color: "var(--ap-muted)" }}>
@@ -50,7 +50,7 @@ export function AdjacencyCalcClient() {
         <span>Overbuilding an outdated prior-age building (~+{calc.oldYield} baseline)</span>
       </label>
 
-      <div className="grid gap-3 sm:grid-cols-3">
+      <div aria-live="polite" className="readouts grid gap-3 sm:grid-cols-3">
         <div className="rounded-xl border p-4" style={{ backgroundColor: "var(--ap-recessed)", borderColor: "var(--ap-border)" }}>
           <p className="text-xs" style={{ color: "var(--ap-muted)" }}>Adjacency Bonus</p>
           <p className="mt-1 text-2xl font-bold font-mono" style={{ color: "var(--ap-accent)" }}>+{calc.adjacency}</p>
@@ -61,7 +61,7 @@ export function AdjacencyCalcClient() {
         </div>
         <div className="rounded-xl border p-4" style={{ backgroundColor: "var(--ap-recessed)", borderColor: "var(--ap-border)" }}>
           <p className="text-xs" style={{ color: "var(--ap-muted)" }}>Net Gain {overbuilding ? "(vs Old)" : "(New Tile)"}</p>
-          <p className="mt-1 text-2xl font-bold font-mono" style={{ color: "#10b981" }}>+{calc.netGain}</p>
+          <p className="mt-1 text-2xl font-bold font-mono" style={{ color: "var(--ok)" }}>+{calc.netGain}</p>
         </div>
       </div>
 

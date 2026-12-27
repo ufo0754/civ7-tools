@@ -2,17 +2,17 @@
 
 :root {
   color-scheme: dark;
-  --ap-bg: #110f0a;
-  --ap-surface: #1b1710;
-  --ap-surface-hover: #262016;
-  --ap-recessed: rgba(14, 11, 7, 0.78);
+  --ap-bg: #0a191c;
+  --ap-surface: #102629;
+  --ap-surface-hover: #173236;
+  --ap-recessed: #0b1e21;
   --ap-border: rgba(212, 175, 55, 0.22);
   --ap-text: #f7f3e8;
-  --ap-muted: #b8ae95;
-  --ap-accent: #ca8a04;
+  --ap-muted: #bdc9c4;
+  --ap-accent: #f4ce80;
   --ap-accent-strong: #a16207;
-  --ap-nav-bg: rgba(17, 15, 10, 0.9);
-  --ap-footer-bg: #0b0906;
+  --ap-nav-bg: #0a191cf5;
+  --ap-footer-bg: #071215;
 }
 
 :root[data-theme="light"] {
@@ -24,7 +24,7 @@
   --ap-border: rgba(120, 92, 24, 0.16);
   --ap-text: #1c180e;
   --ap-muted: #5c533b;
-  --ap-accent: #a16207;
+  --ap-accent: #80500c;
   --ap-accent-strong: #854d0e;
   --ap-nav-bg: rgba(250, 248, 242, 0.9);
   --ap-footer-bg: #f1ecdf;
@@ -35,7 +35,7 @@ body {
   color: var(--ap-text);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", var(--font-geist-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-wrap: anywhere;
 }
 
 button:not(:disabled),
@@ -47,4 +47,96 @@ select {
 :focus-visible {
   outline: 2px solid var(--ap-accent);
   outline-offset: 2px;
+}
+
+:root {
+  --display: Georgia, serif;
+  --radius: 8px;
+  --banner: #102f30;
+  --highlight: #ffe1a2;
+  --scene: url(/acropolis.svg);
+  --ok: #52dfb1;
+  --risk: #ff9388;
+  --caution: #ffc979;
+}
+:root[data-theme="light"] {
+  --ok: #006950;
+  --risk: #ab241c;
+  --caution: #895200;
+}
+
+body { font-family: var(--font-geist-sans), system-ui, sans-serif; font-variant-numeric: tabular-nums }
+header > div, main > div.mx-auto, footer > div.mx-auto {max-width: 71rem}
+header > div {height:64px}
+header a span {font-size:17px}
+.insignia {color:var(--ap-accent); width:27px; height:27px}
+header nav a {font-size:13px; padding-block:10px; white-space:nowrap}
+header nav a[aria-current] {font-weight:700; text-decoration-thickness:2px!important; text-underline-offset:8px!important}
+header button {width:38px;height:38px}
+main > div.mx-auto {padding-block:24px 56px}
+main > div > .panorama {margin-bottom:20px}
+.panorama {
+  background:linear-gradient(90deg,var(--banner) 40%,transparent 72%),var(--scene) right center / auto 100% no-repeat,var(--banner);
+  padding:28px 34px; color:white; border-radius:var(--radius);
+}
+.panorama > :first-child {font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--highlight)}
+h1,h2 {font-family:var(--display); text-wrap:balance}
+.panorama h1 {font-size:clamp(32px,3.4vw,47px);font-weight:700;letter-spacing:-.036em;max-width:57%;line-height:1.06;margin:10px 0}
+.panorama h1 + p {max-width:min(48%,480px);font-size:15px;line-height:1.5;color:#ffffffde}
+.panorama div {display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.panorama a {font-size:12px;font-weight:600;border:1px solid #ffffff50;border-radius:var(--radius);padding:9px 12px;background:#0002}
+.panorama a:hover {background:white;color:var(--banner)}
+.panorama :focus-visible {outline-color:white}
+main section:has([data-track]) {border-radius:var(--radius);box-shadow:0 6px 20px #00000008}
+main section label, main section .grid > * {min-width:0}
+main section label > span:first-child {display:block;font-size:13px;font-weight:600;margin-bottom:7px}
+main :is(select,input[type=number],button[data-track]) {min-height:42px;border-radius:var(--radius)}
+main :is(input[type=range],input[type=checkbox]) {accent-color:var(--ap-accent);cursor:pointer}
+main input[type=checkbox] {width:18px;height:18px;flex:none}
+main :is(select,input,button):hover,main label:focus-within {border-color:var(--ap-accent)!important}
+main button.text-white,main button[aria-pressed=true][data-track^=filter] {background:var(--ap-accent)!important;color:var(--ap-bg)!important}
+main :is(button,a,select) {transition:background-color .16s,border-color .16s,opacity .16s}
+main button:active {transform:translateY(1px)}
+main .grid:has(>label) {row-gap:16px}
+main .readouts > div {border-radius:var(--radius);border-top:3px solid var(--ap-accent)!important}
+main .readouts p:first-child {font-weight:600;font-size:13px}
+main .readouts p:nth-child(2) {margin-block:6px}
+main .font-mono {font-family:var(--font-geist-mono),monospace}
+main table {font-variant-numeric:tabular-nums; overflow-wrap:normal}
+main tbody tr:hover {background:var(--ap-surface-hover)}
+main details summary {padding-block:6px}
+@media(max-width:980px){
+  header > div {height:auto;padding-block:9px;flex-wrap:wrap;row-gap:4px}
+  header > div > div {display:contents}
+  header nav {order:3;width:100%;justify-content:space-between}
+  header nav a {font-size:12px}
+  .panorama {background-size:100% 100%, 62% auto,auto;background-position:center,right bottom,center}
+}
+@media(max-width:767px){
+  header nav a {padding:5px 0 9px}
+  header nav {justify-content:flex-start;gap:20px}
+  main > div.mx-auto {padding:14px 12px 36px}
+  .panorama {padding:18px;background:linear-gradient(90deg,var(--banner) 5%,transparent 100%),linear-gradient(0deg,var(--banner) 38%,transparent 94%),var(--scene) right top / auto 72% no-repeat,var(--banner)}
+  .panorama > :first-child {font-size:10px;letter-spacing:.1em;max-width:73%}
+  .panorama h1 {max-width:80%;font-size:clamp(24px,6.8vw,32px);text-wrap:pretty;text-shadow:0 1px 6px #0009}
+  .panorama h1 + p {font-size:13px;max-width:100%}
+  .panorama a {font-size:11px;padding:9px 6px}
+  .panorama div {margin-top:10px;gap:6px}
+  main > div > .panorama {margin-bottom:12px}
+  main :is(select,input[type=number],input[type=text]) {font-size:16px}
+  main section:has([data-track]) {padding:14px}
+}
+@media(prefers-reduced-motion:reduce){main * {transition:none!important}}
+
+.ages > div {position:relative; border-radius:3px;background:linear-gradient(125deg,color-mix(in srgb,var(--ap-accent) 9%,transparent), transparent 70%);box-shadow:inset 0 3px var(--ap-accent)}
+.ages p:first-child {font-weight:700;letter-spacing:.12em}
+.ages p:nth-child(2) {font: bold 22px/1.25 var(--display);margin-block:10px}
+.ages p:last-child {font-size:14px;line-height:1.5}
+.ages > div:not(:last-child)::after {content:'◆';position:absolute;top:50%;right:-11px;transform:translate(50%,-50%);color:var(--ap-accent);font-size:12px}
+.readouts > div:last-child {box-shadow:inset 0 0 0 1px var(--ok)}
+@media(max-width:767px){
+  .ages > div:not(:last-child)::after {top:auto;right:50%;bottom:-11px;transform:translate(50%,50%)}
+  .setup {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .setup label:first-child {grid-column:1/-1}
+  .readouts > div {display:flex;align-items:center;justify-content:space-between}
 }
