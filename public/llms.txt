@@ -1,0 +1,15 @@
+# Civ 7 Tools — Three-Age Planner & Adjacency Calculator
+> Unofficial Sid Meier's Civilization VII planning tools and mechanics reference.
+Site: https://www.civ7tools.com
+Steam App ID: 1295660
+
+## Core Tools & Guides
+- / : Three-Age Leader × Civilization Path Planner with unlock milestones
+- /adjacency-overbuilding : Interactive District Adjacency & Overbuilding Yield Calculator
+- /civ-unlock-paths : Antiquity to Exploration to Modern civ unlock conditions
+- /leader-civ-synergies : Top leader and civilization synergy pairings
+- /overbuilding-guide : Overbuilding rules, Ageless & Warehouse placement tips
+- /age-transitions : What resets and what persists across Age transitions
+- /victory-conditions : Science, Culture, Economic, and Military victory tracks
+- /towns-vs-cities : Town specialization and settlement cap strategy
+- /pc-crash-fixes : DX12/Vulkan crash and mod compatibility troubleshooting

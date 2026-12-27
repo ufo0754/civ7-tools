@@ -1,0 +1,58 @@
+export const reviewedOn = "2026-12-27";
+
+export const guides = {
+  "/": {
+    label: "3-Age Civ Planner",
+    answer:
+      "Civilization VII divides every campaign into Antiquity, Exploration, and Modernity. Track your target unlock milestones in the previous Age so your leader × civilization path transitions smoothly toward your victory condition.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/adjacency-overbuilding": {
+    label: "Adjacency & Overbuilding",
+    answer:
+      "Core adjacency pairings stay consistent across all Ages: Science & Production scale with Resources, Food & Gold scale with Coast and Navigable Rivers, Culture & Happiness scale with Mountains and Natural Wonders, and Wonders boost all yield buildings.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/civ-unlock-paths": {
+    label: "Civ Unlock Paths",
+    answer:
+      "Exploration and Modern civilizations can be unlocked either historically through your leader/previous civ or via specific map milestones (for example improving Camel resources for the Abbasids, settling coastal cities for the Chola, or settling islands for Hawai'i).",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/leader-civ-synergies": {
+    label: "Leader × Civ Synergies",
+    answer:
+      "Pair leaders whose passive abilities amplify your chosen Age victory track rather than locking rigidly to one historical route. Flexibility across Ages helps you adapt to map spawns.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/overbuilding-guide": {
+    label: "Overbuilding Guide",
+    answer:
+      "Outdated buildings from prior Ages lose adjacency bonuses and drop to minimal base yields while keeping maintenance costs. Overbuilding restores adjacency bonuses on prime tiles—never block prime tiles early with Ageless or Warehouse buildings.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/age-transitions": {
+    label: "Age Transitions",
+    answer:
+      "Each Age transition resets outdated yields while preserving Ageless structures, Wonders, Warehouses, Unique Districts, and earned Legacy bonuses. Prepare your cities before the Age progress bar nears 100%.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/victory-conditions": {
+    label: "Victory Conditions",
+    answer:
+      "Every Age contributes Legacy Path points across Science, Culture, Economic, and Military tracks. Completing Modern Age victory projects seals the campaign win.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/towns-vs-cities": {
+    label: "Towns vs Cities",
+    answer:
+      "Keep most settlements as specialized Towns feeding Gold and Food into a smaller core of high-adjacency Cities so your economy scales without exceeding your settlement cap comfortably.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+  "/pc-crash-fixes": {
+    label: "PC & Console Crash Fixes",
+    answer:
+      "When experiencing crashes in Civilization VII, verify game files, toggle between DirectX 12 and Vulkan, disable conflicting UI mods after patches, and update GPU drivers.",
+    sources: [["Civilization VII on Steam", "https://store.steampowered.com/app/1295660/"]],
+  },
+} as const;
